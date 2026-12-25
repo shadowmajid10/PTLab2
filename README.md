@@ -10,7 +10,8 @@
 **Выполнил:** Аларадж Заиналабедин  
 **Группа:** САПР-1.3  
 **Вариант:** 4  
-**Репозиторий:** [shadowmajid10/PTLab2](https://github.com/shadowmajid10/PTLab2)
+**Репозиторий:** [shadowmajid10/PTLab2](https://github.com/shadowmajid10/PTLab2)  
+**Сайт:** https://lab2-alpha-mocha.vercel.app/
 
 ## 1. Цель работы
 
